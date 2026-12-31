@@ -1,4 +1,4 @@
-# SLOPBUSTER: stop AI slop in Claude Code with a "before" memory
+# SLOPBUSTER: Stop Claude AI Forgetting What Great Job It Did BEFORE
 
 *Claude Code skills + a hook that make Claude search its own past chats and reuse the fix that already worked, instead of re-inventing. Persistent memory for AI agents, prompt engineering, fewer repeated mistakes. Works with Claude Code (Anthropic) on Windows, Mac and Linux.*
 
