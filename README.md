@@ -6,6 +6,8 @@
 
 > **[Get the prompt: SLOPBUSTER-PROMPT.md](SLOPBUSTER-PROMPT.md)**: copy, paste into Claude Code, done.
 
+> **NEW: [FIND-THE-SOURCE.md](FIND-THE-SOURCE.md)**: a guidebook for training your AI out of slop. Find where the fault came from (another AI's prompt, your program, your own earlier rule, the input, a switched-off check) and fix it there, so all future output is fixed. With a paste-in prompt.
+
 ---
 
 ## The story (a true one)
