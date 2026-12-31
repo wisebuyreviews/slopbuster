@@ -34,7 +34,7 @@ A company worth two trillion dollars builds one of the smartest AIs on earth, an
 | The cure was lost | an old skill page was trimmed, and the working fix went into an archive nobody read | never prune a cure with proof; the search reads the archives too |
 | Half the cure came back, half didn't | the fix was written down once but not placed in the program that writes the prompts | a fix lives where every job passes (the prompt-writing code), not only in a note |
 | Other AIs did odd things | they take words literally: "perfectly still" froze water, "coastal" painted a sea, "no sea" painted a sea, "family" added a child, "walk towards the viewer" walked out of the picture, "bow" made a theatre bow | skill `prompt-rewrite`: suspect the words first, rewrite in the model's language, test one |
-| Rigid word lists didn't fit new cases | every scene is different | a prompt council (another model as prompt expert + engineer), fed with every earlier cure, writes three new prompts |
+| Rigid word lists didn't fit new cases | every scene is different | a prompt council (another model as prompt expert + engineer), fed with every earlier cure, writes three new prompts; Claude redraws with them by itself, looks, and keeps the one that is right |
 | The same fault came back after "fixed" | "fixed" was said without proof | "fixed" only when: cause found, test proves it, a check stops it coming back, the line is in the skill |
 | The owner repeated himself | the lesson stayed in the chat | every rule and correction goes into the job's skill the same minute |
 | The owner got angry | always the same reason: his time was wasted | anger = a signal: name the broken rule, run `before`, write the line |
