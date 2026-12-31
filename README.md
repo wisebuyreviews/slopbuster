@@ -12,6 +12,7 @@
 > 3. [The great "before" function](prompts/3-THE-BEFORE-FUNCTION.md)
 > 4. [Prompt engineering that sticks](prompts/4-PROMPT-ENGINEERING.md)
 > 5. [The source is the prompt, not a stupid AI](prompts/5-SOURCE-IS-THE-PROMPT.md)
+> 6. [Fix at root, and everything that grew from it](prompts/6-FIX-AT-ROOT.md) (a full skill: [skills/fix-at-root](skills/fix-at-root/SKILL.md))
 
 > **NEW: [FIND-THE-SOURCE.md](FIND-THE-SOURCE.md)**: a guidebook for training your AI out of slop. Find where the fault came from (another AI's prompt, your program, your own earlier rule, the input, a switched-off check) and fix it there, so all future output is fixed. With a paste-in prompt.
 
