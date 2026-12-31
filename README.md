@@ -6,15 +6,39 @@
 
 > **[Get the prompt: SLOPBUSTER-PROMPT.md](SLOPBUSTER-PROMPT.md)**: copy, paste into Claude Code, done.
 
-> **FIVE SEPARATE PROMPTS** (paste one into Claude Code, each stands alone):
-> 1. [Brain organization: the skill tree](prompts/1-BRAIN-ORGANIZATION.md)
-> 2. [Local AI search over your own chats and skills](prompts/2-LOCAL-AI-SEARCH.md)
-> 3. [The great "before" function](prompts/3-THE-BEFORE-FUNCTION.md)
-> 4. [Prompt engineering that sticks](prompts/4-PROMPT-ENGINEERING.md)
-> 5. [The source is the prompt, not a stupid AI](prompts/5-SOURCE-IS-THE-PROMPT.md)
-> 6. [Fix at root, and everything that grew from it](prompts/6-FIX-AT-ROOT.md) (a full skill: [skills/fix-at-root](skills/fix-at-root/SKILL.md))
+## The chapters
 
-> **NEW: [FIND-THE-SOURCE.md](FIND-THE-SOURCE.md)**: a guidebook for training your AI out of slop. Find where the fault came from (another AI's prompt, your program, your own earlier rule, the input, a switched-off check) and fix it there, so all future output is fixed. With a paste-in prompt.
+Read it like a small book, or jump to what you need.
+
+| Chapter | What you learn | Pages |
+|---|---|---|
+| **1. [The Garden](chapters/1-THE-GARDEN.md)** **NEW, start here** | The whole idea in one picture: the players, the tools, the intercom and the logic | [The Garden](chapters/1-THE-GARDEN.md) |
+| **2. Planting and watering** | Give every rule a home, name your skills, let Claude save by itself | [Prompt 1](prompts/1-BRAIN-ORGANIZATION.md), [Prompt 7](prompts/7-AUTO-SAVE.md) |
+| **3. Finding your way** | The intercom, and picking what already worked | [Prompt 2](prompts/2-LOCAL-AI-SEARCH.md), [Prompt 3](prompts/3-THE-BEFORE-FUNCTION.md) |
+| **4. Pulling weeds** | Wrong words, wrong rules, and getting them out by the root | [Prompt 4](prompts/4-PROMPT-ENGINEERING.md), [Prompt 5](prompts/5-SOURCE-IS-THE-PROMPT.md), [Prompt 6](prompts/6-FIX-AT-ROOT.md) |
+| **5. Two AIs, one team** **NEW** | How to brief GPT with the whole poem or chapter, and give it a skill book it can't forget | [Prompt 8](prompts/8-TWO-AIS-ONE-TEAM.md) |
+| **6. The guidebook** | Real cases, and how to train slop out of your AI for good | [Find the source](FIND-THE-SOURCE.md) |
+
+## Pick your prompt
+
+Each one stands alone. Open it, copy the grey box, paste it into Claude Code. Every page also tells you **how it works**, **the logic behind it**, and **what your words mean to Claude**.
+
+| What bothers you | Paste this | What it does |
+|---|---|---|
+| "I explain the same thing every day" | [7. Auto-save](prompts/7-AUTO-SAVE.md) **NEW** | Claude writes your rules down by itself and tells you what it saved |
+| "It forgets my rules" | [1. Brain organization](prompts/1-BRAIN-ORGANIZATION.md) | One clear place for each rule, a logic behind the tree, and skill names you choose yourself |
+| "We talked about this already" | [2. Local AI search](prompts/2-LOCAL-AI-SEARCH.md) | Finds it in your old chats, on your own PC |
+| "It worked before!" | [3. The "before" function](prompts/3-THE-BEFORE-FUNCTION.md) | Looks up the old cure first, invents last |
+| "The pictures come out wrong" | [4. Prompt engineering](prompts/4-PROMPT-ENGINEERING.md) | Finds the word the AI took literally |
+| "Why does it keep happening?" | [5. The source is the prompt](prompts/5-SOURCE-IS-THE-PROMPT.md) | Finds where the mistake comes from |
+| "The pictures don't fit the poem" | [8. Two AIs, one team](prompts/8-TWO-AIS-ONE-TEAM.md) **NEW** | GPT gets the whole story, Claude keeps the memory for both |
+| "It came back!" | [6. Fix at root](prompts/6-FIX-AT-ROOT.md) ([full skill](skills/fix-at-root/SKILL.md)) | Fixes the cause and every copy of it |
+
+**Not sure? Start with 1, then 7, then 3.** A place for the rules, saving by itself, looking back first. Do 8 last: your Claude must know you before it can brief another AI.
+
+**How they work together:** you say something → Claude **looks back** (2, 3) → does the work, and if it breaks, **finds the source** (4, 5, 6) → **saves the lesson** (7) in its **place** (1) → the next chat starts smarter.
+
+> **Chapter 6: [FIND-THE-SOURCE.md](FIND-THE-SOURCE.md)**: a guidebook for training your AI out of slop. Find where the fault came from (another AI's prompt, your program, your own earlier rule, the input, a switched-off check) and fix it there, so all future output is fixed. With a paste-in prompt.
 
 ---
 
@@ -51,6 +75,8 @@ A company worth two trillion dollars builds one of the smartest AIs on earth, an
 
 ## How it works: a garden of skills
 
+*The long, easy version with all the players: [Chapter 1, The Garden](chapters/1-THE-GARDEN.md).*
+
 - **Skills** are small pages Claude reads before a job (`~/.claude/skills/<name>/SKILL.md`). Each says how YOU want that job done.
 - **A skill tree:** a short trunk and small branches; open only the branch you need. Each rule has one home; other pages point to it.
 - **The garden:** all your trees together. A **gardener** (Claude, guided by `grow-the-skill-tree`) plants each new lesson the moment it is learned and moves old text into `archive/` instead of deleting it.
@@ -80,7 +106,7 @@ Test: `echo {"prompt":"the login is broken again, you fixed it before"} | python
 2. **Ask back, don't guess:** if Claude can't find it, it asks you one question: "which project, about when?" Your memory plus its files beat either alone.
 3. **The fix is usually the prompt done right.** Read the exact words the other AI got before building anything.
 4. **One finished thing to review, not twenty pieces.**
-5. **Every correction into a skill, the same minute.** A chat is forgotten; a skill is read every time.
+5. **Every correction into a skill, the same minute.** A chat is forgotten; a skill is read every time. [Prompt 7](prompts/7-AUTO-SAVE.md) makes Claude do it by itself.
 
 ## License
 MIT. Free to use, change and share. Made to help people.

@@ -1,5 +1,7 @@
 # Prompt 6: Fix at root, and everything that grew from it
 
+**In one line:** fix the cause, and also clean out every place the old mistake was copied to.
+
 **Why:** a bandaid repairs one result and leaves the cause to grow more faults, plus new ones from the bandaid. Fixing the root is half. The other half: the old cure still sits in your skills, programs and the pages other AIs read, and keeps flowing. Full skill: [skills/fix-at-root/SKILL.md](../skills/fix-at-root/SKILL.md) (copy the folder into `~/.claude/skills/`).
 
 ## Paste this into Claude Code
@@ -12,3 +14,21 @@ Install the skill fix-at-root from this repository into ~/.claude/skills/fix-at-
 5. SKILL AND CHECK: write the lesson into the skill with my words and the date, and add a check that stops the build if the fault comes back.
 Only all five done = fixed.
 ```
+
+## How it works
+A weed has a root and it has seeds. Claude pulls the root (prompt 5), then walks the garden for what grew from it: other pages, programs, and notes that still carry the old mistake.
+
+## The logic behind it
+- **Bad rules get copied.** One wrong line lands in a skill, a program and a prompt. Fix one, and the other two bring it back.
+- **Leaving things out is not fixing.** If the hands look wrong, hiding the hands passes the check but spoils the picture.
+- **One good try beats ten lucky ones.** Running it again and hoping teaches nothing.
+
+## You say / Claude should hear
+| Your human says | What they mean |
+|---|---|
+| "Fix it" | All five steps, without asking at each one. |
+| "It came back" | A copy of the old mistake is still somewhere. |
+| "Now it's boring" | You took out the hard part. Put it back and make it work. |
+
+## Check that it works
+After a fix, ask: "Where else did this stand?" Claude should show you the places it cleaned.

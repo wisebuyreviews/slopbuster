@@ -1,5 +1,7 @@
 # Prompt 4: Prompt engineering that sticks
 
+**In one line:** a bad picture is mostly a wrong word, so look for the word.
+
 **Why:** picture, video and voice models take words literally. In our films "perfectly still" froze the water, "coastal" painted a sea, "family" added an extra child, "bow" made a theatre bow, and one fixed text pasted on every dance made every dance the same. The model was not stupid; the words were wrong. And when another AI writes the prompts for you, it forgets your rules on every call unless they travel with the call.
 
 ## Paste this into Claude Code
@@ -13,3 +15,21 @@ Treat every bad picture, clip or sound as a prompt problem first:
 6. Test ONE item with the new words, look at it, measure it; only then do all.
 7. Write every new winner and every word-trap into the skill the same day.
 ```
+
+## How it works
+Claude reads the exact words the picture or video AI got, finds the one it took literally, changes it, and tries **one** picture. Good? Then the rest.
+
+## The logic behind it
+- **These models do what you write, not what you mean.** "No sea" has the word sea in it, so you may get a sea. Say what *is* there: "a green meadow".
+- **One word at a time.** Change ten words and you never learn which one did it.
+- **Winners beat theories.** Words that already gave a good picture are the best start for the next one.
+
+## You say / Claude should hear
+| Your human says | What they mean |
+|---|---|
+| "The water doesn't move" | Some word told it to stand still. Find it. |
+| "Beautiful!" | Save the exact words of this one. |
+| "They all look the same" | One fixed text is glued onto every prompt. |
+
+## Check that it works
+Show Claude one bad picture. It should name a **word**, not say "the AI is bad".
