@@ -4,6 +4,10 @@
 
 > Nobody yells at a hammer. The human brings the vision, the taste and the memory. The AI is the tool. Our job is to set up the tool so a correction given once stays given.
 
+## Before you get angry at slop, look in the mirror
+
+Most people don't know any of this. They get slop, get angry at the AI, and try again with the same setup. But the slop came from somewhere: a prompt we wrote, a rule we never gave it, a memory we never set up, a check we never made. The AI is a tool, and the tool does what it is set up to do. Look in the mirror first: what did **I** give it, and what did I forget to give it? That is where the fix is.
+
 ## The problem nobody tells you: the AI has no memory of what it did last
 
 Every new chat starts empty. The AI does not remember the cure it found yesterday, the rule you gave it an hour ago in another chat, or the great result you praised last week. Inside one long chat it forgets too: old parts get summarized and the details are gone. So it invents again, and makes the same fault again, and you say the same thing again. It is not lazy and not stupid. It simply has no past unless you give it one.
