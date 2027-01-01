@@ -99,10 +99,10 @@ And write a name on the next one: **who** said it, **when**, and **which mistake
 ## Paste this into Claude Code
 ```
 Look for the straitjackets in our workflow: rules, limits, bans, stops and checks that hold the work back. First only look, change nothing.
-1. SEARCH our skills, CLAUDE.md, prompts and programs for: never, always, must, at most, at least, only, refuse, banned, limit, and for places where a program cuts text, swaps words or stops the work.
-2. For EACH one tell me in a simple table: what it does, WHOSE rule it is (my own words with a date, a tested fact, or something you made up), which mistake it came from, and whether the cause of that mistake is healed.
-3. PAIRS: list every two rules that fight each other about the same job, side by side, with date and owner. My newest words win.
-4. SORT them: KEEP (my words, safety, privacy, money, deleting, publishing, passwords, backups, laws), HEAL FIRST (the cause is still there), TAKE OFF (the cause is healed, or it was only a guess), ORPHAN (nobody knows where it came from: read the exact words the last machine received, then test with and without it).
+1. SEARCH our skills, CLAUDE.md, prompts and programs for: never, always, must, at most, at least, only, refuse, banned, limit, stop, do not, before, every, and for places where a program cuts text, swaps words or stops the work. Read short files whole; some rules use none of these words.
+2. For EACH one tell me in a simple table: what it does, WHOSE rule it is (my own words with a date, a tested fact, or something you made up), which mistake it came from, and whether the cause of that mistake is healed. If no name or reason is written, say "unknown", do not guess.
+3. PAIRS: list every two rules that fight each other about the same job, side by side, with date and owner. My newest dated words win, but never over a safety, privacy, money or deleting rule. No date? Ask me.
+4. SORT them: KEEP (my words unless my newer words replaced them, safety, privacy, money, deleting, publishing, passwords, backups, laws, and every safety setting and permission of Claude itself), HEAL FIRST (the cause is still there), TAKE OFF (the cause is healed, or it was only a guess), ORPHAN (nobody knows where it came from: read the exact words the last machine received; after my OK, test with and without it, on a copy. Never send, publish or delete anything in a test).
 5. Show me the table and wait for my OK.
 6. After my OK, one at a time: save a copy of the old page, heal the cause where it started, take the rule off, and say what you WANT instead of what is forbidden.
 7. PROVE it: make the same thing with the old words and with the new words, side by side, same settings, at least three times each. Tell me the count honestly, also if the old way won.
