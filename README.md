@@ -6,6 +6,8 @@
 
 > **[Get the prompt: SLOPBUSTER-PROMPT.md](SLOPBUSTER-PROMPT.md)**: copy, paste into Claude Code, done.
 
+> **NEW: [Workflow Review Dash](workflow-review-dash/README.md), look under the hood.** See every instruction your Claude follows, let it find the ones that fight each other, edit them, and ask about any line. One page on your own computer, nothing to install but Python.
+
 > **One AI, a folder of recipes, and a gardener who keeps them healthy.**
 > Your Claude is one good worker. Each skill is a recipe book on the shelf: say "make a song" and it opens the song book. That works wonderfully, until the books fill up with rules that fight each other. Then somebody has to prune. This repository shows you how.
 
@@ -44,6 +46,8 @@ Each one stands alone. Open it, copy the grey box, paste it into Claude Code. Ev
 | "Why does it keep happening?" | [5. The source is the prompt](prompts/5-SOURCE-IS-THE-PROMPT.md) | Finds where the mistake comes from |
 | "The pictures don't fit the poem" | [8. Two AIs, one team](prompts/8-TWO-AIS-ONE-TEAM.md) **NEW** | GPT gets the whole story, Claude keeps the memory for both |
 | "So many rules and nothing gets done" | [9. Take off the straitjackets](prompts/9-TAKE-OFF-THE-STRAITJACKETS.md) **NEW** | Finds the rules that tie your AI up, shows whose they are, takes off the ones that only hide a mistake |
+| "Two rules fight each other and I can't see where" | [Workflow Review Dash](workflow-review-dash/README.md) **NEW** | Shows all instructions on one page and puts contradictions side by side |
+| "Which recipe was that again?" | [The loop, easy names and grafting](workflow-review-dash/README.md#the-loop) **NEW** | `song-workflow`, `song-meme-workflow`: names you would say yourself, and how one healthy workflow grows the next |
 | "It is not listening to me!" | [9. Too many bosses](prompts/9-TAKE-OFF-THE-STRAITJACKETS.md) **NEW** | Finds the rules that fight each other, so your newest word wins |
 | "It came back!" | [6. Fix at root](prompts/6-FIX-AT-ROOT.md) ([full skill](skills/fix-at-root/SKILL.md)) | Fixes the cause and every copy of it |
 
