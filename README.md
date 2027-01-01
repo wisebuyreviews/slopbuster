@@ -6,6 +6,16 @@
 
 > **[Get the prompt: SLOPBUSTER-PROMPT.md](SLOPBUSTER-PROMPT.md)**: copy, paste into Claude Code, done.
 
+> **One AI, a folder of recipes, and a gardener who keeps them healthy.**
+> Your Claude is one good worker. Each skill is a recipe book on the shelf: say "make a song" and it opens the song book. That works wonderfully, until the books fill up with rules that fight each other. Then somebody has to prune. This repository shows you how.
+
+## Watch first: how it all started
+
+| The walk and talk | The song it ended in |
+|---|---|
+| [![Why Does Claude Keep Forgetting? Watch on YouTube](pictures/walk-and-talk.jpg)](https://youtu.be/gUGExLxKYoI) | [![Slop Busters, the music film. Watch on YouTube](pictures/slop-busters-film.jpg)](https://youtu.be/OhSMwrw8Bt4) |
+| **[Why Does Claude Keep Forgetting?](https://youtu.be/gUGExLxKYoI)** I went for a walk and told the whole story: two AIs, one garden, the magic word BEFORE, and what really helped. It ends with the song | **[SLOP BUSTERS!](https://youtu.be/OhSMwrw8Bt4)** Sunny is handcuffed to the slop machine. Who are you going to call? [Listen (MP3)](song/Slop-Busters.mp3), [sing along (words)](song/lyrics.md) |
+
 ## The chapters
 
 Read it like a small book, or jump to what you need.
@@ -16,8 +26,9 @@ Read it like a small book, or jump to what you need.
 | **2. Planting and watering** | Give every rule a home, name your skills, let Claude save by itself | [Prompt 1](prompts/1-BRAIN-ORGANIZATION.md), [Prompt 7](prompts/7-AUTO-SAVE.md) |
 | **3. Finding your way** | The intercom, and picking what already worked | [Prompt 2](prompts/2-LOCAL-AI-SEARCH.md), [Prompt 3](prompts/3-THE-BEFORE-FUNCTION.md) |
 | **4. Pulling weeds** | Wrong words, wrong rules, and getting them out by the root | [Prompt 4](prompts/4-PROMPT-ENGINEERING.md), [Prompt 5](prompts/5-SOURCE-IS-THE-PROMPT.md), [Prompt 6](prompts/6-FIX-AT-ROOT.md) |
-| **5. Two AIs, one team** **NEW** | How to brief GPT with the whole poem or chapter, and give it a skill book it can't forget | [Prompt 8](prompts/8-TWO-AIS-ONE-TEAM.md) |
-| **6. The guidebook** | Real cases, and how to train slop out of your AI for good | [Find the source](FIND-THE-SOURCE.md) |
+| **5. Take off the straitjackets** **NEW** | Bandaids and stops pile up when the root is not healed. How to find them and take them off | [Prompt 9](prompts/9-TAKE-OFF-THE-STRAITJACKETS.md) |
+| **6. Two AIs, one team** | How to brief GPT with the whole poem or chapter, and give it a skill book it can't forget | [Prompt 8](prompts/8-TWO-AIS-ONE-TEAM.md) |
+| **7. The guidebook** | Real cases, and how to train slop out of your AI for good | [Find the source](FIND-THE-SOURCE.md) |
 
 ## Pick your prompt
 
@@ -32,13 +43,15 @@ Each one stands alone. Open it, copy the grey box, paste it into Claude Code. Ev
 | "The pictures come out wrong" | [4. Prompt engineering](prompts/4-PROMPT-ENGINEERING.md) | Finds the word the AI took literally |
 | "Why does it keep happening?" | [5. The source is the prompt](prompts/5-SOURCE-IS-THE-PROMPT.md) | Finds where the mistake comes from |
 | "The pictures don't fit the poem" | [8. Two AIs, one team](prompts/8-TWO-AIS-ONE-TEAM.md) **NEW** | GPT gets the whole story, Claude keeps the memory for both |
+| "So many rules and nothing gets done" | [9. Take off the straitjackets](prompts/9-TAKE-OFF-THE-STRAITJACKETS.md) **NEW** | Finds the rules that tie your AI up, shows whose they are, takes off the ones that only hide a mistake |
+| "It is not listening to me!" | [9. Too many bosses](prompts/9-TAKE-OFF-THE-STRAITJACKETS.md) **NEW** | Finds the rules that fight each other, so your newest word wins |
 | "It came back!" | [6. Fix at root](prompts/6-FIX-AT-ROOT.md) ([full skill](skills/fix-at-root/SKILL.md)) | Fixes the cause and every copy of it |
 
 **Not sure? Start with 1, then 7, then 3.** A place for the rules, saving by itself, looking back first. Do 8 last: your Claude must know you before it can brief another AI.
 
 **How they work together:** you say something → Claude **looks back** (2, 3) → does the work, and if it breaks, **finds the source** (4, 5, 6) → **saves the lesson** (7) in its **place** (1) → the next chat starts smarter.
 
-> **Chapter 6: [FIND-THE-SOURCE.md](FIND-THE-SOURCE.md)**: a guidebook for training your AI out of slop. Find where the fault came from (another AI's prompt, your program, your own earlier rule, the input, a switched-off check) and fix it there, so all future output is fixed. With a paste-in prompt.
+> **Chapter 7: [FIND-THE-SOURCE.md](FIND-THE-SOURCE.md)**: a guidebook for training your AI out of slop. Find where the fault came from (another AI's prompt, your program, your own earlier rule, the input, a switched-off check) and fix it there, so all future output is fixed. With a paste-in prompt.
 
 ---
 
