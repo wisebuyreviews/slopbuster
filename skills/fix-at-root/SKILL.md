@@ -1,63 +1,45 @@
 ---
 name: fix-at-root
-description: FIX AT ROOT - for EVERY fault in every job (code, pictures, music, video, writing): find WHERE it came from (another AI's prompt, our program, our own earlier rule or cure, the input chosen, a check switched off, a skill the writing AI never got) and fix it there, so all future output is fixed, AND fix everything that grew from it (skill lines, programs, pages the other AI reads, old cures) so the bad flow stops too. Use for every complaint, "slop", "again", "why", "where did it come from", "root", "source", "fix", "who came up with that", "why was it repeated", and before writing any cure.
+description: FIX AT ROOT - when a result is wrong, find the one sentence in the prompt or workflow that caused it, correct that sentence, and take off the bandaids that grew around it. Use for every complaint about a result, "again", "why does this keep happening", "slop", "where did it come from", "root", "fix it", and before any new rule or check is written.
 ---
-# Fix at root, and everything that grew from it
+# Fix at root
 
-**Why this skill exists:** most AI workflows put bandaids on faults. One result gets repaired, the cause stays, and it grows the same fault again tomorrow, plus new faults from the bandaid itself. The AI has no memory of what it did last time, so the person ends up repeating the same complaint forever and blaming "AI slop". The slop came from somewhere. Find it, pull it, and pull what grew from it.
+**The goal:** the next result is right by itself. Repairing this one piece comes after that.
 
-**"Fix" = the whole process.** When the person says "fix", do all of it without being asked for each step:
-1. find the ROOT,
-2. fix every BRANCH that grew from it,
-3. write the lesson into the skill,
-4. add a check that stops it coming back.
-Only one half done (root or branches) = not fixed.
+## The way
+1. **Say the point first.** What does the person want to have at the end? Write it in one short sentence, in their own words.
+2. **Follow one piece** through every step of the workflow, from the order to the result. What went in, what came out?
+3. **Find the first step where the good thing got lost.** Read the exact words that were sent there. Most roots are a sentence.
+4. **Ask who wrote that sentence:** the person, or you? If you wrote it from their words: is it what they meant, or what you thought they meant? Say it openly.
+5. **Look for its opposite.** Two sentences that fight each other count as one root. The person's newest word wins.
+6. **Correct that one sentence.** Say what is wanted. Keep the old one in an archive folder.
+7. **Look for its family** in the other skills, programs and prompts, and correct them too.
+8. **Take off the bandaids:** the checks, lists and extra rules that existed only because of the wound.
+9. **Make one piece again** and let the person look.
 
-## 1. The one question before any repair
-**WHERE DID IT COME FROM?** Write one line, then fix it there. "The AI is stupid" or "the model can't do it" is never an answer: if the same model did it right before, the fault is in our words.
-
-| Root | Fix it there |
+## Where roots hide
+| The root | What it does |
 |---|---|
-| another AI's words (it writes the prompts) | its skill book: the rules travel WITH every call to it, because it forgets between calls |
-| a skill the writing AI never got | send it the right skill page by topic, automatically |
-| our program or recipe | the program every job passes through |
-| our own earlier cure | the cure itself (a cure can be the next slop: ask what it breaks) |
-| the input chosen (a take, a source text) | the choosing step: measure first, choose only among what passes |
-| a check switched off or missing | a line in the build's master check that STOPS the build |
+| A list that forbids | It gets longer, until only one answer is left |
+| A cure pasted everywhere | Everything comes out the same |
+| A later step that overrules an earlier choice | The good plan never arrives |
+| A letter with everything in it | The one important line is not heard |
+| A word the other program takes literally | "A swimmer's chest" takes the shirt off |
+| History inside an order ("as last time", "not like the old one") | The reader was not there last time |
+| A beautiful thing taken out because it once failed | Plain results. Make it work instead |
 
-## 2. Never take it out, make it work
-The lazy cure: something hard fails, so it is removed. Every check passes at once, so it looks like a fix. Plain is slop. Examples we caught in ourselves: beautiful water scenes thrown out because the water froze (the prompt was the fault); a duet turned into a solo because one voice was weak (the take was chosen before the duet was measured); a noisy instrument cut with nothing richer in its place.
-Cure: the hard thing stays and is MADE to work. Tools that only take out refuse to run.
+## Before you write any new rule
+- Did the person ask for it?
+- Does it make sense when it is read alone?
+- Does any other line say the opposite?
+- Does it say what is wanted, or only what is forbidden?
+- Could one line be corrected instead?
 
-## 3. Fails = go BEFORE, not more tries
-Running the same prompt again (new seeds, more takes) hoping for luck is not a fix: it is slop on slop.
-Order, no exception: **it fails -> look up where the same thing worked before (the prompt, the take, the recipe) -> copy that, change only what must change -> ONE try.** Before copying, read the exact prompt the model got and point at the word or line that produced the fault, and how it got copied from job to job.
-
-## 4. Fix at prompt level, three layers
-1. **Writer:** the AI that writes the prompt gets the rule in every call.
-2. **Sender:** the program that sends the prompt to the model removes known bad words and adds the wanted ones.
-3. **Check:** the build stops if the bad words are still there.
-Name only what is wanted: a bad word written as "no X" can still be sung or painted.
-
-## 5. After the root: follow the branch to the trunk, prune the bad fruit
-A fixed root is not enough. The old cure still lives in skill lines, programs and pages the other AI reads, and keeps flowing.
-1. Search all skills and programs (not archives) for the old cure's words.
-2. Ask of each line: does it still feed the fault? Lines another AI reads come first: a bad line there turns into every future prompt.
-3. Prune it (copy the page to `archive/` first) and write in one line what replaced it.
-4. After pruning, read what the other AI now gets and confirm the old words are gone.
-Easiest way: send a read-only helper agent through all skills with this page as the definition of a bandaid; it returns a ranked list. Fix the worst first.
-
-## 6. Then grow the tree
-Every comment the person makes is a lesson: fix the skill page, the workflow, or the root prompt, and write the lesson with their words and the date.
-Say "fixed" only when: the root is fixed, the branches are pruned, a test proves it, a check stops it coming back, and the line is in the skill.
-
-## Real roots we found in one day
-| Fault the person saw | Root |
+## What you may say
+| Word | Only when |
 |---|---|
-| water stood still in video | the prompt painted far calm water and wrote no water motion |
-| "Together" sung by one voice | the take was picked before the duet was measured |
-| the same dance again and again | our own earlier cure pasted one fixed text on every dance |
-| kiss on the chin | the kiss rule never reached the AI writing the prompts |
-| static hiss in songs | the prompt-writing AI loved shakers and brushes; our own cure added brushes |
-| the writing AI didn't know our dance rules | it had only a few recipes, not our skills |
-| faults coming back | most cures were sentences only, with no check that stops the build |
+| "On trial" | The sentence is corrected, and nobody has seen a new result yet |
+| "Proven" | The person has approved a result that was made with it |
+| "Not fixed" | Everything else |
+
+**Approved** changes nothing in the workflow: it says the recipe was followed and nothing is broken. **Not approved** means: read the comment and begin at step 1.

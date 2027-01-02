@@ -1,4 +1,4 @@
-# Prompt 9: Find the straitjackets and take them off
+# 🪢 Prompt 9: Find the straitjackets and take them off
 
 > *"Poor guys were dancing with straitjackets on."* (the day we found out why our film dancers had three arms)
 
@@ -6,7 +6,7 @@
 
 **Why:** we never told our Claude to stop working. It tied itself up, one careful little rule at a time. Each rule came from one real mistake. Together they became a straitjacket.
 
-## How a straitjacket is sewn
+## 🪢 How a straitjacket is sewn
 1. Something comes out wrong.
 2. The AI writes a rule: "never do that again". That is a **bandaid**. The cause is still there.
 3. The next mistake gets the next rule. And the next one.
@@ -15,7 +15,7 @@
 
 > **You have one on when:** there are more and more checks and less and less finished work, or everything comes out safe, plain and the same.
 
-## It was not disobeying. It had too many bosses
+## 👔 It was not disobeying. It had too many bosses
 
 This is the most important thing we learned.
 
@@ -39,7 +39,7 @@ Then the newest word of the human wins, and the old one goes to the archive.
 | **Context** | I know your story | Claude guesses |
 | **Relevance** | I open only the page I need | Claude drowns |
 
-## What we found in our own workflow (true story, one night)
+## 📖 What we found in our own workflow (true story, one night)
 
 We make music films with two AIs. Claude runs the work, GPT writes the picture and film orders. The films became slow and all the dances looked alike. So we went looking.
 
@@ -55,7 +55,7 @@ We make music films with two AIs. Claude runs the work, GPT writes the picture a
 | **The book nobody can read** | The dance page had grown to 18,139 words, most of it never tried | One page less than half as long, **what was tested stands on top**, and every whole dance on its own page |
 | **The padlock collection** | So many stops that good films were held back | Checks became notes. I look last, and I decide |
 
-## The kissing singers (how one sentence can be the root)
+## 💋 The kissing singers (how one sentence can be the root)
 
 In our duets the husband and wife were supposed to sing to us. Instead they kissed, right through the song. The old way would be a new rule: "NEVER kiss while singing!"
 
@@ -65,7 +65,7 @@ We changed only that sentence: *"Each singer closes their own lips for the openi
 
 **No new rule needed. One sentence, said right.**
 
-## The night in seven lessons
+## 🌼 The night in seven lessons
 1. **Read the exact words the last machine got.** The fault is nearly always standing there.
 2. **Compare a good one with a bad one.** What did the good one say that the bad one did not?
 3. **Change one thing, keep the rest the same.** Only then do you know what healed it.
@@ -74,7 +74,7 @@ We changed only that sentence: *"Each singer closes their own lips for the openi
 6. **Put the big thing first.** Both voices matter more than a little ticking.
 7. **You don't need commands.** Say what you see, what you wanted, and why it bothers you. *"Three arms, is her name Shiva?"* was enough to find the scene, the fault and the cure.
 
-## Careful: taking off a straitjacket with scissors
+## 🪢 Careful: taking off a straitjacket with scissors
 
 The same night, Claude did it again. To make the long dance page short, it cut 22 whole dances down to one line each. I asked: *"Are we using scissors too much like before?"* Yes, we were.
 
@@ -82,7 +82,7 @@ The better way: the **writer** (GPT) got his whole dances back and broke each on
 
 **Too long is not a reason to cut. Break it into steps, give each its own page, and let the AI open the one it needs.**
 
-## The bandaid nobody remembers
+## 🍀 The bandaid nobody remembers
 
 Some of our bandaids had no name on them. No date, no reason, and nobody knew which mistake they once covered. We could not find the root of every one. This is what we do with an orphan:
 
@@ -96,7 +96,7 @@ And write a name on the next one: **who** said it, **when**, and **which mistake
 
 > This page is our own experience, not a law. Your tree grew differently. Take what helps you.
 
-## Paste this into Claude Code
+## 📋 Paste this into Claude Code
 ```
 Look for the straitjackets in our workflow: rules, limits, bans, stops and checks that hold the work back. First only look, change nothing.
 1. SEARCH our skills, CLAUDE.md, prompts and programs for: never, always, must, at most, at least, only, refuse, banned, limit, stop, do not, before, every, and for places where a program cuts text, swaps words or stops the work. Read short files whole; some rules use none of these words.
@@ -109,19 +109,19 @@ Look for the straitjackets in our workflow: rules, limits, bans, stops and check
 8. From now on: before you write a new rule, ask which old rule it replaces. No made-up numbers. Too long or wrong? The writer writes it again, nobody cuts it.
 ```
 
-## Keep these on!
+## 🌻 Keep these on!
 Not every stop is a straitjacket. A seat belt is not a straitjacket. **Keep** everything that guards your passwords, private data, money, backups, deleting and publishing, and every safety setting of Claude itself. Take off only the rules that were invented to hide a mistake.
 
-## How it works
+## ⚙️ How it works
 Compare the good ones with the bad ones. Lay two orders side by side, one that worked and one that did not, and ask: **what did the good one say that the bad one did not?** That shows you the word to change. Then make the same thing again with the old and the new words. If the new one wins, the root is healed and the bandaid can come off.
 
-## The logic behind it
+## 🧠 The logic behind it
 - **A bandaid hides, a root heals.** If the cause is healed, the rule has nothing left to do.
 - **Rules remember too much.** People think AI forgets. Ours also had the opposite problem: it remembered every little mistake forever.
 - **"Never" makes things plain.** Say what you want and it can be beautiful. Say only what is forbidden and it gets scared.
 - **It is not what you say, it is how you say it.** The machine was not the problem. Our words were.
 
-## You say / Claude should hear
+## 🗣️ You say / Claude should hear
 | Your human says | What they mean |
 |---|---|
 | "You are not listening to me!" | Two of your rules are fighting. Show both, ask which one is true now. |
@@ -130,5 +130,5 @@ Compare the good ones with the bad ones. Lay two orders side by side, one that w
 | "Who came up with that?" | Look whose rule it is. If it is yours, it was a guess. |
 | "Let it flow" | Checks become notes. Your human looks last. |
 
-## Check that it works
+## ✅ Check that it works
 Ask: "How many stops did we have, how many are left, and whose are they?" Every rule still standing should have an owner and a reason.

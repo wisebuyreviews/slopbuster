@@ -1,4 +1,4 @@
-# Prompt 2: Local AI search over your own chats and skills
+# 📘 Prompt 2: Local AI search over your own chats and skills
 
 **In one line:** a search box for Claude over everything you two ever said, on your own computer.
 
@@ -6,7 +6,7 @@
 
 What we run: a little always-on service on the PC (words + a tiny meaning model, about 84 MB) over every old chat, skill page and archive. One question, about 0.1 seconds, returns the best few places. The AI then opens ONE page. The found line is a finger pointing, not the truth.
 
-## Paste this into Claude Code
+## 📋 Paste this into Claude Code
 ```
 Build me a private local search over my own Claude Code history and skills, on this PC only, no internet:
 1. Index: every chat transcript (~/.claude/projects/**/*.jsonl, my messages and your answers), every skill page (~/.claude/skills/**), including archive folders, and my notes folder. Leave out private papers (money, health, family, passwords); ask me which folders those are.
@@ -18,20 +18,20 @@ Build me a private local search over my own Claude Code history and skills, on t
 Keep it stdlib where possible; tell me plainly what you did not test.
 ```
 
-## How it works
+## ⚙️ How it works
 Like the index at the back of a book. Claude asks one question, gets a few places back, and opens **one** page instead of reading the whole shelf.
 
-## The logic behind it
+## 🧠 The logic behind it
 - **You remember that it was said; the search remembers where.** Together you find it in seconds.
 - **The found line is a finger, not the truth.** It can be old. So Claude opens the page and reads around it.
 - **The search stays on your PC** and needs no internet. But the lines Claude reads go to Claude's company, like everything you type in the chat. So leave private papers out of the index.
 
-## You say / Claude should hear
+## 🗣️ You say / Claude should hear
 | Your human says | What they mean |
 |---|---|
 | "We talked about this" | Search first, then answer. Do not guess. |
 | "Some weeks ago, about the garden" | Those are the search words and the date. |
 | "Don't read everything again" | One question, one page. |
 
-## Check that it works
+## ✅ Check that it works
 Ask about something you two decided long ago. Claude should name the file and the date.

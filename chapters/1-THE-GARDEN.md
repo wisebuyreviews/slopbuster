@@ -1,4 +1,4 @@
-# Chapter 1: The Garden
+# 🟢 Chapter 1: The Garden
 
 ![A family tending a sunny garden with fruit trees](../pictures/garden.jpg)
 *Look closely: pears on an apple tree. That is a graft, a good branch set on another tree. More about it below. (Picture painted by an AI.)*
@@ -9,7 +9,7 @@ You don't need to know anything about computers for this chapter. If you ever gr
 
 > The idea comes from a small book of 1903, *As a Man Thinketh* by James Allen. He says the mind is like a garden: tend it, or weeds will grow by themselves. We tried it on an AI. It works there too.
 
-## The garden in one picture
+## 🍀 The garden in one picture
 
 ```mermaid
 flowchart TD
@@ -34,7 +34,7 @@ flowchart TD
 | **Compost** | the archive folder | old things go here, they are not thrown away |
 | **Fence** | your private papers | they stay out of skills, and Claude opens them only when you ask |
 
-## The players
+## 🌻 The players
 A garden needs more than one pair of hands, and everybody has their own job.
 
 | Player | Who is it? | Does | Never does |
@@ -47,7 +47,7 @@ A garden needs more than one pair of hands, and everybody has their own job.
 
 **Nobody grades their own fruit.** The one who made it is the worst judge of it. A test, a second reader, or you must look.
 
-## The tools
+## 🪴 The tools
 | Tool | In plain words | Get it |
 |---|---|---|
 | **Skill** | a page that says how *you* want a job done | [Prompt 1](../prompts/1-BRAIN-ORGANIZATION.md) |
@@ -59,7 +59,7 @@ A garden needs more than one pair of hands, and everybody has their own job.
 
 A skill is what you **like**. A tool is what **makes** it. Best of all is a liking built into the tool, because then nobody can forget it.
 
-## The intercom
+## 🌸 The intercom
 Think of a big house with a button on the wall. You press it and ask: *"Where did we write down the size of the titles?"* A moment later you hear: *"Tree video, branch titles, third line."*
 
 1. It searches your skill pages and your old chats, on your own computer.
@@ -72,7 +72,7 @@ It only points. The page is the truth.
 
 **Good to know:** the search runs on your own computer, but what Claude *reads* goes to Claude's company, like everything you type in the chat. So leave private papers out of the search.
 
-## What gardeners do
+## 🍃 What gardeners do
 | Move | What it means | Example |
 |---|---|---|
 | **Plant** | make a new skill | you start a newsletter: plant `sunday-letter` |
@@ -86,25 +86,25 @@ It only points. The page is the truth.
 
 **At the gate** ask two questions before you plant anything: *Is it true? Is it good for people?*
 
-## The logic behind it
+## 🧠 The logic behind it
 - **Claude forgets when a chat ends. The garden does not.** So the learning must live in the garden, not in the chat.
 - **A picture is quicker than a manual.** "Prune this tree" says in three words what would take a page: read it, remove what is doubled, keep what works, archive the rest.
 - **One home for every rule.** A tree has one trunk. Look there and you are right.
 - **Small work every day beats a big clean-up once a year.** So does your real garden.
 - **Everybody knows their job.** When it is clear who decides, Claude stops asking about small things and never skips the big ones.
 
-## You say / Claude should hear
+## 🗣️ You say / Claude should hear
 | Your human says | What they mean |
 |---|---|
 | "Plant a tree for my newsletter" | Make a new skill with its trunk page. Offer names. |
-| "That's good fruit" | They love it. Save exactly how it was made. |
+| "That's good fruit" | The recipe was right. Leave it as it is. |
 | "There are weeds in here" | Old or wrong rules are left. Find them, show them, clear them. |
 | "Prune it" | Make it shorter. Archive, don't destroy. |
 | "Can we graft that?" | It works there. Use it here too, unchanged. |
 | "Ask the garden" | Search first, then answer, and name the page. |
 | "You went to the wrong tree" | The label is unclear. Mend the skill's description. |
 
-## Teach your Claude the garden
+## 🌷 Teach your Claude the garden
 Paste this into Claude Code:
 ```
 Let us use a garden as our shared picture for everything you learn from me. When we talk about skills and rules, these words mean (if I really talk about plants or cooking, they mean what they say):
@@ -137,8 +137,8 @@ Now do this:
 4. Test it: write five things I might say in garden words, and tell me what you would do for each. I correct you, and you save the corrections.
 ```
 
-## Check that it works
+## ✅ Check that it works
 Open a **new** chat and say only: *"Ask the garden how I like my titles."* Claude should name the tree, open the page and give you your own words back.
 
 ---
-**Next:** [Chapter 2: Planting and watering](../README.md#the-chapters)
+**Next:** [Chapter 2: Planting and watering](../README.md#-the-chapters)

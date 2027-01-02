@@ -1,4 +1,4 @@
-# Workflow Review Dash: look under the hood
+# 🟢 Workflow Review Dash: look under the hood
 
 **See the workflow your Claude really follows, edit it, and ask it about every line.**
 
@@ -8,7 +8,7 @@ Workflow Review Dash opens the hood. Everything stands on one page, in plain sen
 
 ![Workflow Review Dash: two rules that fight each other, side by side](screenshot.jpg)
 
-## Start it
+## ▶️ Start it
 
 You need Python 3.9 or newer. Nothing else to install.
 
@@ -33,7 +33,7 @@ Download https://github.com/wisebuyreviews/slopbuster and read workflow-review-d
 Tell me in plain words what it does and whether it is safe. If I say yes, start it for me with my own rules.
 ```
 
-## Two notes on the kitchen door
+## 🍅 Two notes on the kitchen door
 
 > Water the tomatoes every morning.
 >
@@ -43,7 +43,7 @@ Each note makes sense. But on a rainy morning, what should the boy do? He can't 
 
 Your AI stands in front of that door all day. A person sees the trouble in seconds. The AI just picks one note, and tomorrow it picks the other.
 
-## What you can do there
+## 🖱️ What you can do there
 
 | Button | What it does |
 |---|---|
@@ -53,13 +53,13 @@ Your AI stands in front of that door all day. A person sees the trouble in secon
 | **Delete** | Out it goes |
 | **Put it back** | Every change is backed up first, so nothing is lost |
 
-## Three things to look for
+## 👀 Three things to look for
 
 1. **Two sentences that fight.** "Every picture must be different" and "always start with the same picture".
 2. **Text out of context.** "Only 3 of those at most." Three of what? It made sense on the day it was written. Today it lands on everything.
 3. **The same thing said twice.** You correct one, and the other lives on.
 
-## How we caused it ourselves (a true story)
+## 📖 How we caused it ourselves (a true story)
 
 We had a friendly button: **"I loved this"**. Every press told Claude: *remember what was good here*. So it added a sentence. And another. Praise, jokes and questions all turned into rules.
 
@@ -72,7 +72,7 @@ The cure was a smaller button with a clear meaning:
 
 A page of instructions should get clearer with time, not longer.
 
-## The loop
+## 🔄 The loop
 
 ```
    1. CALL IT BY NAME          "song-workflow"
@@ -98,7 +98,7 @@ A page of instructions should get clearer with time, not longer.
 
 The loop only closes if you can **find** the recipe again. That is why names matter.
 
-## Give every workflow a name you would say yourself
+## 🏷️ Give every workflow a name you would say yourself
 
 Name it after the job, and put `workflow` at the end:
 
@@ -111,7 +111,7 @@ Name it after the job, and put `workflow` at the end:
 
 Now you say "make a song, song-workflow", and Claude opens the right book. On the dash you find it under the same name.
 
-## Graft a new tree onto a healthy one
+## 🌿 Graft a new tree onto a healthy one
 
 You don't have to start from nothing. `song-meme-workflow` is a graft of `song-workflow`: it takes over what already works, and its own page holds **only what is different**.
 
@@ -128,7 +128,7 @@ Make a new skill called song-meme-workflow, grafted from song-workflow.
 
 Change the two names to fit your own job. When the first tree gets better, the graft gets better with it.
 
-## Good to know
+## 💡 Good to know
 
 - **It runs on your own computer.** Your pages leave it only when you press **Find contradictions** or **Ask**. Then they go to your own AI program (Claude Code, or Codex). Untick private pages first.
 - **No AI program? It still works.** It makes the question for you, you paste it into any AI chat, and paste the answer back.

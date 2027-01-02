@@ -1,10 +1,10 @@
-# Prompt 8: Two AIs, one team (Claude and GPT)
+# 🟢 Prompt 8: Two AIs, one team (Claude and GPT)
 
 **In one line:** GPT reads the whole poem and writes the picture words, Claude runs the work and keeps the memory, you decide.
 
 **Do this after prompts 1 and 7.** Your Claude must know you first. Then it can speak for you to another AI.
 
-## What we learned
+## 🍀 What we learned
 We make films from old poems, songs and books: thousands of painted pictures. This is what we saw in our own work. It is our experience, not a law of nature.
 
 | What we tried | What happened | What we do now |
@@ -21,7 +21,7 @@ We make films from old poems, songs and books: thousands of painted pictures. Th
 
 **Why Claude is good at the other half:** Claude Code can read and write files on your computer. So Claude can keep the memory for both of them, start the programs, look at the results and repair.
 
-## Who does what
+## 🌻 Who does what
 | Player | Job |
 |---|---|
 | **You** | say what you love and what you don't |
@@ -29,7 +29,7 @@ We make films from old poems, songs and books: thousands of painted pictures. Th
 | **Claude** | sends the full story and the skill book, looks at every result, mends, saves |
 | **The painter** (an image model) | paints exactly what the words say |
 
-## A good brief for GPT has seven lines
+## 🪴 A good brief for GPT has seven lines
 1. **What it is for:** who will see it, and what they should feel.
 2. **The whole work:** the full poem or chapter, with year, place and people.
 3. **What we loved before,** with the exact words that made it.
@@ -47,7 +47,7 @@ We make films from old poems, songs and books: thousands of painted pictures. Th
 
 The line alone sounds sad. The **poem** knows she is happy. That is what context does.
 
-## The skill book: how GPT "remembers"
+## 🌸 The skill book: how GPT "remembers"
 GPT starts empty on every call, just like a new Claude chat. **Two forgetful AIs forget twice as much.** So the memory lives in files, and Claude carries it to GPT every time.
 
 ```mermaid
@@ -64,7 +64,7 @@ flowchart LR
 - Only the pages that fit. A short book is read better than a thick one.
 - A new winner goes into the skill page, and so it reaches GPT the next time by itself.
 
-## Paste this into Claude Code
+## 📋 Paste this into Claude Code
 ```
 From now on you and GPT work as one team for my creative work. You lead and keep the memory. GPT writes the picture and scene words. I decide.
 
@@ -90,21 +90,21 @@ WHAT YOU DO WITH THE ANSWER
 9. Give GPT's words to the painter uncut. Do not shorten them. Only when a picture came out wrong do you change words (11).
 10. Look at every result yourself, beside the words of the poem at that place. Does it show what is said there? Check hands, faces, clothes of the time, and odd things in the corners.
 11. Something wrong: find the word that caused it, change it yourself, paint that ONE again and look. Works: write "bad word -> what happened -> better word" into the skill page. Not painted again yet: mark it "not tested". Wrong twice: tell GPT what you saw and ask for a new scene.
-12. I love it: save GPT's exact words in the skill page as a winner. Next time send the closest winner along and change only people and place.
+12. I approve it: the recipe stays as it is. If these words cured something that was wrong before, they replace the old words in the skill page.
 13. GPT's facts (years, names, quotes) are checked at the source before we use them. Cannot check? Mark it "not checked".
 14. Tell me at the end: what GPT wrote, what you mended, what was saved and where.
 
 Start small: ask me for one poem or one page of text, make THREE scenes this way, then stop and show me the words GPT got, the words it gave back, and what you would save.
 ```
 
-## The logic behind it
+## 🧠 The logic behind it
 - **Context makes taste.** A line has a meaning only inside its poem.
 - **Everybody does what they are good at.** One writes, one checks, one decides. Nobody grades their own fruit.
 - **One memory for two AIs.** If each kept its own, they would soon say opposite things.
 - **Rules travel with the question.** A rule GPT does not see in this question does not exist for it.
 - **Winners first.** Words that already worked beat a clever new try.
 
-## You say / Claude should hear
+## 🗣️ You say / Claude should hear
 | Your human says | What they mean |
 |---|---|
 | "Ask GPT" | Send the whole story and the skill book, not one line. |
@@ -113,5 +113,5 @@ Start small: ask me for one poem or one page of text, make THREE scenes this way
 | "GPT did it again" | The rule is not in the skill book. Put it there, not only in the chat. |
 | "This one is gorgeous" | Save the exact words as a winner. |
 
-## Check that it works
+## ✅ Check that it works
 Ask Claude: *"Show me the last question you sent to GPT."* You should see the whole text, your rules, and at least one winner in it. If it is one line, you found the reason for the slop.
