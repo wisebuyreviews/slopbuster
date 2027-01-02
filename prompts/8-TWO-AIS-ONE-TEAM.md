@@ -62,7 +62,7 @@ flowchart LR
 
 - Water in the picture? The water page goes along. A dance? The dance page goes along.
 - Only the pages that fit. A short book is read better than a thick one.
-- A new winner goes into the skill page, and so it reaches GPT the next time by itself.
+- Words that cured something go into the skill page in place of the bad ones, and so they reach GPT the next time by themselves.
 
 ## 📋 Paste this into Claude Code
 ```
@@ -111,7 +111,7 @@ Start small: ask me for one poem or one page of text, make THREE scenes this way
 | "This has nothing to do with the poem" | GPT got too little context. Look at what you sent. |
 | "Why so short?" | Somebody cut the picture words. Send them whole. |
 | "GPT did it again" | The rule is not in the skill book. Put it there, not only in the chat. |
-| "This one is gorgeous" | Save the exact words as a winner. |
+| "This one is gorgeous" | The recipe was right. Leave it as it is. |
 
 ## ✅ Check that it works
 Ask Claude: *"Show me the last question you sent to GPT."* You should see the whole text, your rules, and at least one winner in it. If it is one line, you found the reason for the slop.
